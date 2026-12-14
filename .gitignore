@@ -38,3 +38,9 @@ dist/
 .DS_Store
 Thumbs.db
 
+.rag_cache.json
+data/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
